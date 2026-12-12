@@ -21,7 +21,7 @@ node* rotate_left(node *root);
 node* rotate_right(node *root);
 void yazdir(node *root);
 node* f_free(node *root);
-int main(){//mainddeki test icin yapay zekadan edge case maini istedim burada  onu yazdim
+int main(){       
 
 node *root = NULL;
 int datas[] = {40, 20, 60, 10, 30, 50, 70, 5, 15, 25, 27};
